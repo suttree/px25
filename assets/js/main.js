@@ -178,8 +178,8 @@ var main = (function($) { var _ = {
 
 		// Window.
 
-			// Remove is-preload-* classes on load.
-				_.$window.on('load', function() {
+			// Reveal the gallery when the DOM is ready.
+				$(function() {
 
 					_.$body.removeClass('is-preload-0');
 
